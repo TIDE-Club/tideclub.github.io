@@ -5,7 +5,7 @@
 
   const APPLY_LINK_DEFAULT = 'https://tideclub26.feishu.cn/share/base/form/shrcnYVMC76jFL0oD5ChfRJbBff';
   const APPLY_LINK_YUHONG = 'https://tideclub26.feishu.cn/share/base/form/shrcnlmjpcnAIq55M84kT2YtrTe';
-  const PROJECT_PORTAL_LINK = 'https://tideclub26.aiforce.cloud/app/app_4k70fuutr5nxe';
+  const PROJECT_PORTAL_LINK = 'https://tide-club.github.io/studygroup.github.io/';
   const DEADLINE = new Date('2026-06-14T12:00:00+08:00').getTime();
 
   const guideSteps = [
