@@ -47,7 +47,7 @@ window.TIDE_DATA = {
           "members": "6-8人",
           "partner": "TIDE Club",
           "expectedOutcome": "社团/学生组织场景调研报告、AI赋能社团应用方案、AI工具或智能体原型Demo、项目展示PPT或网页展示材料、可用于后续推广和迭代的实践总结",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "滚动择优录取",
           "coreObjectives": [
             {
@@ -121,7 +121,7 @@ window.TIDE_DATA = {
           "members": "6-8人",
           "partner": "TIDE Club",
           "expectedOutcome": "团队协作与项目管理场景调研报告、智能管理系统产品方案、AI Agent功能设计文档、可展示的系统原型Demo或MVP、项目展示PPT或网页展示材料、可用于后续迭代和真实团队试用的实践总结",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "滚动择优录取",
           "coreObjectives": [
             {
@@ -199,7 +199,7 @@ window.TIDE_DATA = {
           "partner": "中远海运科技股份有限公司",
           "techIndicators": "降低常规航行场景ETA预测偏差，提升航道任意点位船舶到达时间预测精度；搭建常态化交通运行评估机制；打磨智能体风险研判、场景识别、业务问答、违规预警等核心能力",
           "expectedOutcome": "输出标准化测试与调研成果，支撑海事航行预判智能化升级；输出规范的交通运行分析报表；沉淀全套技术文档与可复用模块，助力VTS海事监管智能化落地",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "滚动录取，名额有限，先到先得",
           "coreObjectives": [
             {
@@ -414,7 +414,7 @@ window.TIDE_DATA = {
           "partner": "南京凯奥思数据技术有限公司",
           "techIndicators": "提升各加热段温度稳定性与坯料加热均匀性，实现燃料消耗降低与产线综合能效提升；实现控制系统智能化、稳定化与工程化升级，解决工业模型漂移、工况扰动复杂、控制参数固化等问题",
           "expectedOutcome": "输出加热炉数据处理台账、模型辨识代码、控制算法仿真成果、节能优化效果分析；输出闭环模型辨识结果、工况分类数据集、APC自适应调参逻辑、技术文档与项目汇报材料",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "滚动录取，名额有限，先到先得",
           "coreObjectives": [
             {
@@ -684,7 +684,7 @@ window.TIDE_DATA = {
           "partner": "CUHKSZ SAI",
           "techIndicators": "完成一个可展示的AI Workflow Demo，沉淀一套可复用的Prompt、模板和风险控制Checklist",
           "expectedOutcome": "AI金融工作流Demo、项目说明文档、Prompt/Workflow模板、Final Demo展示、AI使用风险与校验清单",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "面试筛选，择优录取",
           "coreObjectives": [
             {
@@ -766,7 +766,7 @@ window.TIDE_DATA = {
           "partner": "CUHKSZ SAI",
           "techIndicators": "完成FIWARE FDF/TNO TSG、Gaia-X Compliance Service+Registry、Semantic Treehouse、Interoperability Test Bed+SEMIC Validator四类工具调研与最小demo",
           "expectedOutcome": "data space工具链架构图、四份技术调研报告、四个方向最小demo、集成场景demo、工具对比矩阵、展示材料",
-          "progress": "已结束",
+          "progress": "招募结束，运营中",
           "achievements": "滚动择优录取",
           "coreObjectives": [
             {
