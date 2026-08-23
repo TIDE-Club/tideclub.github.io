@@ -6,6 +6,7 @@
   const APPLY_LINK_DEFAULT = 'https://tideclub26.feishu.cn/share/base/form/shrcnYVMC76jFL0oD5ChfRJbBff';
   const APPLY_LINK_YUHONG = 'https://tideclub26.feishu.cn/share/base/form/shrcnlmjpcnAIq55M84kT2YtrTe';
   const PROJECT_PORTAL_LINK = 'https://tide-club.github.io/studygroup.github.io/';
+  const PROJECT_SITE_LINK = 'https://tide-club.github.io/project.github.io/';
   const DEADLINE = new Date('2026-06-14T12:00:00+08:00').getTime();
 
   const guideSteps = [
@@ -23,8 +24,8 @@
     },
     {
       title: '加入已有项目',
-      description: '如果你想加入已有的 TIDE 项目，请查阅下方各招募中项目的介绍，并在意向项目页面中填写问卷报名。项目管理团队将组织面试，并决定是否录取。',
-      link: '#/projects',
+      description: '如果你想加入已有的 TIDE 项目，请前往独立项目网站浏览当前项目与招募信息，并按页面指引提交申请。',
+      link: PROJECT_SITE_LINK,
       buttonText: '浏览招募项目'
     },
     {
@@ -32,6 +33,71 @@
       description: '学习小组是一种以同学们为主体的共同学习机制，提供自学支持、同伴交流、工具入门、主题探索与成果沉淀。TIDE 为各小组提供平台、资料、工具与流程支持。',
       link: PROJECT_PORTAL_LINK,
       buttonText: '前往学习小组'
+    }
+  ];
+
+  const trialStats = [
+    ['70+ → 150+', '成员规模增长'],
+    ['500+', '活动总覆盖人次'],
+    ['6+', '公开活动与交流'],
+    ['7', '2026 暑期实践项目'],
+    ['20+', '校企合作课题'],
+    ['9', '企业暑期实习推荐']
+  ];
+
+  const activityHighlights = [
+    {
+      image: './assets/images/showcase-expert-lecture.jpg',
+      title: '专家学术讲座',
+      description: '面向在校学生开展 AI 与城市决策等主题分享，连接学术前沿与现实场景。'
+    },
+    {
+      image: './assets/images/showcase-workshop.jpg',
+      title: '学术 Workshop',
+      description: '由专家引导走向朋辈教学，让成员从知识接受者成长为内容组织者与分享者。'
+    },
+    {
+      image: './assets/images/showcase-campus-visit.jpg',
+      title: '高校参访',
+      description: '由在读研究生成员带队，分享科研学习、校园生活与升学经验。'
+    },
+    {
+      image: './assets/images/showcase-company-visit.jpg',
+      title: '科技企业参访',
+      description: '走进企业展厅与业务一线，理解 AI 在真实行业场景中的落地实践。'
+    }
+  ];
+
+  const practiceAreas = [
+    ['智慧航运', 'ETA 预测、VTS 智能体、运力大模型与海运网络异常检测'],
+    ['城市交通', '公交韧性、应急资源优化与灾后交通管控'],
+    ['工业智能', '工业数据建模、加热炉节能与 APC 自适应升级'],
+    ['医疗 AI', '医学数据分析、临床指南智能化与精准医疗探索'],
+    ['数据空间', '跨机构数据空间互联与受控文件传输原型']
+  ];
+
+  const teamTiers = [
+    ['决策层 · 主席团', '发展规划、重大决策与资源协调'],
+    ['管理层 · 部门负责人', '运营规划、项目推进与成员培养'],
+    ['执行层 · 项目组与成员团队', '活动执行、成果产出与项目落地']
+  ];
+
+  const developmentPlans = [
+    {
+      period: '短期目标 · 1 年内',
+      items: [
+        ['完善运行机制', '建立成员培养、项目管理、成果记录与年度总结机制'],
+        ['深化学院资源结合', '推进科研招募、学术分享、技能培训与学生科研培养'],
+        ['扩大项目实践规模', '拓展校企合作与学生自主项目，增加真实场景实践']
+      ]
+    },
+    {
+      period: '长期目标 · 3 年内',
+      items: [
+        ['建设学院特色实践平台', '贯通兴趣培养、技能学习、项目实践与成果输出'],
+        ['形成稳定产学研生态', '拓展企业、科研机构与校内实验室合作'],
+        ['构建校友资源交流体系', '促进校友分享、职业交流、项目合作与经验传承']
+      ]
     }
   ];
 
@@ -121,11 +187,84 @@
     </article>`;
   }
 
+  function renderShowcaseSections() {
+    return `
+      <section class="section showcase-results">
+        <div class="container">
+          <div class="showcase-heading">
+            <p class="showcase-kicker">试运行成果</p>
+            <h2>从兴趣连接到真实实践</h2>
+            <p class="lead">一年来，TIDE 已形成可量化的活动、成员与项目成果，并逐步建立连接课堂知识、真实问题与个人成长的实践路径。</p>
+          </div>
+          <div class="impact-stats">
+            ${trialStats.map(([value, label]) => `<div class="impact-stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('')}
+          </div>
+          <div class="achievement-strip">
+            <span>代表性成果</span>
+            <p>2024 冬季仿真全球挑战赛全球第一名 · 2025 冬季仿真全球挑战赛全球第四名 · ICML 2026 收录</p>
+          </div>
+
+          <div class="showcase-subheading">
+            <h3>课堂之外的学习现场</h3>
+            <p>通过专家分享、朋辈教学、高校科研环境与产业应用需求，让学习发生在真实交流和真实场景中。</p>
+          </div>
+          <div class="activity-gallery">
+            ${activityHighlights.map(item => `<figure class="activity-item">
+              <img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy" />
+              <figcaption><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></figcaption>
+            </figure>`).join('')}
+          </div>
+
+          <div class="practice-layout">
+            <div class="practice-intro">
+              <p class="showcase-kicker">产学研项目</p>
+              <h3>真实场景驱动实践</h3>
+              <p>成员在真实数据清洗、模型构建、算法研发、系统开发和项目汇报中理解科研与产业问题。</p>
+            </div>
+            <div class="practice-areas">
+              ${practiceAreas.map(([title, description], index) => `<div class="practice-area"><span>${String(index + 1).padStart(2, '0')}</span><div><h4>${esc(title)}</h4><p>${esc(description)}</p></div></div>`).join('')}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team-section">
+        <div class="container">
+          <div class="showcase-heading">
+            <p class="showcase-kicker">团队建设</p>
+            <h2>教师指导，学生自主运营</h2>
+            <p class="lead">由黄建华教授担任总顾问及指导教授，学生团队负责日常运营、项目推进、技术支持与成果交付。</p>
+          </div>
+          <div class="team-layout">
+            <div class="team-tiers">
+              ${teamTiers.map(([title, description], index) => `<div class="team-tier"><span>${String(index + 1).padStart(2, '0')}</span><div><h3>${esc(title)}</h3><p>${esc(description)}</p></div></div>`).join('')}
+            </div>
+            <div class="team-functions">
+              <div><h3>运营与项目部</h3><p>日常运营、学习小组、校企项目与品牌宣传</p></div>
+              <div><h3>技术与开发部</h3><p>工具开发、数据支持、平台建设与技术保障</p></div>
+              <p class="team-note"><strong>18 人核心团队</strong><br />覆盖社团运营、项目管理、技术开发与活动组织，为持续发展提供组织保障。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section development-section">
+        <div class="container">
+          <div class="showcase-heading">
+            <p class="showcase-kicker">发展规划</p>
+            <h2>与学院进一步紧密结合</h2>
+            <p class="lead">连接学生培养、科研实践与产业创新，持续服务学院人才培养目标。</p>
+          </div>
+          <div class="development-grid">
+            ${developmentPlans.map(plan => `<div class="development-column"><h3>${esc(plan.period)}</h3><ol>${plan.items.map(([title, description]) => `<li><div><h4>${esc(title)}</h4><p>${esc(description)}</p></div></li>`).join('')}</ol></div>`).join('')}
+          </div>
+        </div>
+      </section>`;
+  }
+
   function renderHome() {
     const club = DATA.club || {};
     const missions = club.missions || [];
-    const domains = DATA.domains || [];
-    const projects = getAllProjects();
 
     return `<div class="fade-in">
       <section class="hero">
@@ -167,18 +306,7 @@
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
-          <div class="section-header">
-            <h2>项目招募中</h2>
-            ${renderCountdown()}
-          </div>
-          <div class="grid grid-3 home-project-grid">
-            ${projects.map(project => projectCard(project)).join('')}
-          </div>
-          <div style="text-align:center;margin-top:28px;">${btn('#/projects', '查看全部项目', 'secondary')}</div>
-        </div>
-      </section>
+      ${renderShowcaseSections()}
     </div>`;
   }
 

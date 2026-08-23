@@ -149,6 +149,58 @@ ul.clean li:before { content: "›"; color: var(--primary); font-weight: 900; ma
 .no-results { display: none; }
 .no-results.show { display: block; }
 
+.showcase-results { background: #f7f9fc; }
+.showcase-heading { max-width: 820px; margin-bottom: 34px; }
+.showcase-heading h2 { margin-bottom: 14px; }
+.showcase-kicker { color: #0f8b8d; font-size: 13px; font-weight: 850; margin-bottom: 10px; }
+.impact-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
+.impact-stat { min-height: 132px; padding: 24px 18px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--line); }
+.impact-stat:last-child { border-right: 0; }
+.impact-stat strong { color: var(--primary-dark); font-size: clamp(25px, 2.5vw, 34px); line-height: 1.1; }
+.impact-stat span { color: var(--muted); font-size: 13px; margin-top: 9px; }
+.achievement-strip { display: grid; grid-template-columns: 140px 1fr; gap: 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.achievement-strip span { color: var(--primary); font-weight: 800; }
+.achievement-strip p { color: #475569; }
+.showcase-subheading { max-width: 760px; margin: 64px 0 24px; }
+.showcase-subheading h3 { font-size: clamp(23px, 2.6vw, 32px); margin-bottom: 10px; }
+.showcase-subheading p { color: var(--muted); }
+.activity-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.activity-item { margin: 0; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.activity-item img { width: 100%; aspect-ratio: 16 / 10; display: block; object-fit: cover; }
+.activity-item figcaption { padding: 20px; }
+.activity-item h3 { font-size: 19px; margin-bottom: 8px; }
+.activity-item p { color: var(--muted); font-size: 14px; }
+.practice-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 64px; margin-top: 72px; padding-top: 42px; border-top: 1px solid var(--line); }
+.practice-intro h3 { font-size: clamp(24px, 3vw, 34px); margin-bottom: 14px; }
+.practice-intro > p:last-child { color: var(--muted); }
+.practice-areas { border-top: 1px solid var(--line); }
+.practice-area { display: grid; grid-template-columns: 42px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.practice-area > span { color: #0f8b8d; font-size: 13px; font-weight: 850; }
+.practice-area h4 { font-size: 16px; margin-bottom: 4px; }
+.practice-area p { color: var(--muted); font-size: 14px; }
+
+.team-section { background: #fff; }
+.team-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: start; }
+.team-tiers { border-top: 1px solid var(--line); }
+.team-tier { display: grid; grid-template-columns: 48px 1fr; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.team-tier > span { color: var(--primary); font-size: 14px; font-weight: 850; }
+.team-tier h3 { font-size: 18px; margin-bottom: 6px; }
+.team-tier p, .team-functions p { color: var(--muted); font-size: 14px; }
+.team-functions { display: grid; gap: 24px; padding-left: 36px; border-left: 1px solid var(--line); }
+.team-functions h3 { font-size: 18px; margin-bottom: 6px; }
+.team-note { padding-top: 22px; border-top: 1px solid var(--line); }
+.team-note strong { color: var(--primary-dark); font-size: 22px; }
+
+.development-section { background: #eaf2f3; }
+.development-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; }
+.development-column { padding-top: 22px; border-top: 3px solid #0f8b8d; }
+.development-column > h3 { font-size: 20px; margin-bottom: 18px; }
+.development-column ol { list-style: none; counter-reset: plan; margin: 0; padding: 0; }
+.development-column li { counter-increment: plan; display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding: 18px 0; border-top: 1px solid rgba(100, 116, 139, .22); }
+.development-column li:before { content: counter(plan, decimal-leading-zero); color: var(--primary); font-size: 13px; font-weight: 850; }
+.development-column h4 { font-size: 16px; margin-bottom: 5px; }
+.development-column p { color: #526276; font-size: 14px; }
+
 .site-footer { background: #0f172a; color: rgba(255,255,255,.72); padding: 36px 0; margin-top: 40px; }
 .footer-grid { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
 .footer-brand { color: #fff; font-weight: 900; font-size: 18px; margin-bottom: 4px; }
@@ -165,6 +217,12 @@ ul.clean li:before { content: "›"; color: var(--primary); font-weight: 900; ma
   .grid-2, .grid-3, .grid-4, .detail-meta-grid, .recruitment-grid { grid-template-columns: 1fr; }
   .guide-card { grid-template-columns: auto 1fr; }
   .guide-card .btn { grid-column: 2; justify-self: start; }
+  .impact-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .impact-stat:nth-child(3) { border-right: 0; }
+  .impact-stat:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+  .practice-layout, .team-layout { grid-template-columns: 1fr; gap: 40px; }
+  .team-functions { padding: 30px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .development-grid { gap: 36px; }
   .footer-grid { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 560px) {
@@ -174,4 +232,13 @@ ul.clean li:before { content: "›"; color: var(--primary); font-weight: 900; ma
   .stat-row { grid-template-columns: 1fr; }
   .detail-title-row { flex-direction: column; }
   .card-pad, .detail-hero { padding: 20px; }
+  .impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .impact-stat { min-height: 116px; padding: 20px 14px; border-bottom: 1px solid var(--line); }
+  .impact-stat:nth-child(odd) { border-right: 1px solid var(--line); }
+  .impact-stat:nth-child(2n) { border-right: 0; }
+  .impact-stat:nth-last-child(-n+2) { border-bottom: 0; }
+  .achievement-strip { grid-template-columns: 1fr; gap: 6px; }
+  .showcase-subheading { margin-top: 50px; }
+  .activity-gallery, .development-grid { grid-template-columns: 1fr; }
+  .practice-layout { margin-top: 54px; padding-top: 32px; }
 }
