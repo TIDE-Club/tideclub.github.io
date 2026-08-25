@@ -272,7 +272,7 @@
         <div class="container hero-inner">
           <div class="hero-copy">
             <h1>${esc(club.name || 'TIDE Club')}</h1>
-            <p class="hero-slogan">${esc(club.slogan || 'Technology and Innovation in Digital Era')}</p>
+            <p class="hero-slogan">${esc(club.slogan || 'A Community for Tech, Innovation, Design and Education')}</p>
             <div class="hero-description">${paragraphs(club.description)}</div>
           </div>
           <aside class="hero-panel">
