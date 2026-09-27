@@ -7,6 +7,7 @@
   const APPLY_LINK_YUHONG = 'https://tideclub26.feishu.cn/share/base/form/shrcnlmjpcnAIq55M84kT2YtrTe';
   const PROJECT_PORTAL_LINK = 'https://tide-club.github.io/studygroup.github.io/';
   const PROJECT_SITE_LINK = 'https://tide-club.github.io/project.github.io/';
+  const RA_RECRUITMENT_LINK = 'https://tide-club.github.io/ResearchAssistantRecruit.github.io/';
   const DEADLINE = new Date('2026-06-14T12:00:00+08:00').getTime();
 
   const guideSteps = [
@@ -33,6 +34,12 @@
       description: '学习小组是一种以同学们为主体的共同学习机制，提供自学支持、同伴交流、工具入门、主题探索与成果沉淀。TIDE 为各小组提供平台、资料、工具与流程支持。',
       link: PROJECT_PORTAL_LINK,
       buttonText: '前往学习小组'
+    },
+    {
+      title: 'RA招募',
+      description: '面向校内教授与研究团队的研究助理岗位发布平台。这里将集中呈现研究方向、工作内容、能力要求与申请渠道。',
+      link: RA_RECRUITMENT_LINK,
+      buttonText: '前往RA招募'
     }
   ];
 
