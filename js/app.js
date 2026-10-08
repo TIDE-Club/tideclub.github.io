@@ -6,16 +6,16 @@
   const APPLY_LINK_DEFAULT = 'https://tideclub26.feishu.cn/share/base/form/shrcnYVMC76jFL0oD5ChfRJbBff';
   const APPLY_LINK_YUHONG = 'https://tideclub26.feishu.cn/share/base/form/shrcnlmjpcnAIq55M84kT2YtrTe';
   const PROJECT_PORTAL_LINK = 'https://tide-club.github.io/studygroup.github.io/';
-  const PROJECT_SITE_LINK = 'https://tide-club.github.io/project.github.io/';
+  const PROJECT_SITE_LINK = 'https://tide-club.github.io/joinprojects.github.io/';
   const RA_RECRUITMENT_LINK = 'https://tide-club.github.io/ResearchAssistantRecruit.github.io/';
   const DEADLINE = new Date('2026-06-14T12:00:00+08:00').getTime();
 
   const guideSteps = [
     {
-      title: '初步想法 · 寻伴',
-      description: '如果你有一个初步想法，希望通过 TIDE 寻找志趣相投的伙伴，请填写这份问卷。运营团队将与你联系，协助你找到合适的同学。',
+      title: '兴趣小组',
+      description: '如果你希望围绕某个兴趣方向发起持续学习、交流或实践的小组，请填写这份问卷。运营团队将与你联系，协助明确主题、寻找成员并推动小组立项。',
       link: 'https://tideclub26.feishu.cn/share/base/form/shrcn7qEHYRwqSsBOmefwyEpRJb',
-      buttonText: '初步想法寻伴报名表'
+      buttonText: '兴趣小组立项报名表'
     },
     {
       title: '成熟想法 · 立项',
